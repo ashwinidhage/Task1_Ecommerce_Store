@@ -1,0 +1,148 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "AeroSound Pro Wireless Noise-Canceling Headphones",
+      "category": "Electronics",
+      "price": 249.99,
+      "rating": 4.8,
+      "reviewsCount": 128,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+      "description": "Experience immersive audiophile-grade audio with active noise cancellation, 40-hour battery life, ergonomic memory foam ear cushions, and ultra-fast Bluetooth 5.3 connectivity.",
+      "features": [
+        "Active Noise Cancellation",
+        "40H Battery Life",
+        "Fast USB-C Charging",
+        "Multi-device Pairing"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Chronos Ultra Smartwatch & Health Tracker",
+      "category": "Wearables",
+      "price": 189.5,
+      "rating": 4.7,
+      "reviewsCount": 94,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+      "description": "Track your vitals with medical-grade precision. Features an Always-On AMOLED Display, continuous SpO2 & Heart Rate monitoring, GPS tracking, and 50m water resistance.",
+      "features": [
+        "AMOLED Display",
+        "Continuous SpO2 & ECG",
+        "Integrated GPS",
+        "5 ATM Waterproof"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ProCraft RGB Mechanical Gaming Keyboard",
+      "category": "Accessories",
+      "price": 119,
+      "rating": 4.9,
+      "reviewsCount": 210,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+      "description": "Engineered for speed and tactile delight. Custom linear mechanical switches, per-key dynamic RGB backlighting, aircraft-grade aluminum top plate, and detachable braided cable.",
+      "features": [
+        "Hot-Swappable Switches",
+        "Aircraft Aluminum Frame",
+        "Per-Key RGB Lighting",
+        "Macro Programmable"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Lumina Vision 4K Ergonomic Studio Monitor",
+      "category": "Electronics",
+      "price": 429.99,
+      "rating": 4.6,
+      "reviewsCount": 76,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80",
+      "description": "Color-accurate 27-inch 4K IPS display tailored for digital creators, developers, and power users. Includes 99% DCI-P3 color gamut, HDR400, and 65W USB-C Power Delivery.",
+      "features": [
+        "4K UHD IPS Panel",
+        "99% DCI-P3 Gamut",
+        "65W USB-C Hub",
+        "Eye-Care Flicker-Free"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Zenith Leather Tech Backpack",
+      "category": "Fashion",
+      "price": 89.95,
+      "rating": 4.8,
+      "reviewsCount": 152,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+      "description": "Handcrafted from water-resistant vegan leather. Fits up to a 16-inch laptop with dedicated padded sleeves, hidden anti-theft pocket, and built-in USB charging port.",
+      "features": [
+        "Water-Resistant Exterior",
+        "16\" Padded Laptop Bay",
+        "Anti-Theft Hidden Pocket",
+        "Luggage Strap Attached"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "SonicPulse Waterproof Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 69.99,
+      "rating": 4.5,
+      "reviewsCount": 88,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+      "description": "Big sound in a compact frame. Dual passive radiators deliver deep bass and crisp audio. IPX7 waterproof rating ensures protection during outdoor trips.",
+      "features": [
+        "IPX7 Waterproof",
+        "24-Hour Playtime",
+        "360° Stereo Sound",
+        "Built-in Speakerphone"
+      ]
+    }
+  ],
+  "users": [],
+  "orders": [
+    {
+      "orderId": "ORD-162385",
+      "userEmail": "guest@example.com",
+      "userName": "Guest User",
+      "items": [
+        {
+          "id": 2,
+          "name": "Chronos Ultra Smartwatch & Health Tracker",
+          "price": 189.5,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+          "quantity": 1
+        },
+        {
+          "id": 3,
+          "name": "ProCraft RGB Mechanical Gaming Keyboard",
+          "price": 119,
+          "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 308.5,
+      "shippingAddress": "124 Tech Blvd, Suite 400",
+      "paymentMethod": "Credit Card (Simulated)",
+      "status": "Processing",
+      "createdAt": "2026-07-28T10:46:42.032Z"
+    },
+    {
+      "orderId": "ORD-273212",
+      "userEmail": "guest@example.com",
+      "userName": "Guest User",
+      "items": [
+        {
+          "id": 2,
+          "name": "Chronos Ultra Smartwatch & Health Tracker",
+          "price": 189.5,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 189.5,
+      "shippingAddress": "124 Tech Blvd, Suite 400",
+      "paymentMethod": "Credit Card (Simulated)",
+      "status": "Processing",
+      "createdAt": "2026-07-28T10:50:03.726Z"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlphaStore - Premium Electronics & Gear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">⚡ ASHWINI<span>Store</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="cart.html" class="cart-badge-btn">🛒 Cart <span class="badge" id="cart-count">0</span></a></li>
+        <li id="nav-auth">
+          <a href="login.html" class="nav-link">Login</a>
+          <a href="register.html" class="btn-primary" style="padding:0.5rem 1rem">Register</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="hero">
+      <h1>Next-Gen Tech & Gear</h1>
+      <p>Discover high-performance gadgets, audiophile gear, and everyday tech essentials with fast global shipping.</p>
+    </section>
+
+    <!-- Search & Filters -->
+    <div class="filter-bar">
+      <div class="search-box">
+        <input type="text" id="search-input" class="search-input" placeholder="Search products..." oninput="handleSearchInput()">
+      </div>
+      <div class="category-tabs">
+        <button class="tab-btn active" onclick="filterCategory('All', this)">All</button>
+        <button class="tab-btn" onclick="filterCategory('Electronics', this)">Electronics</button>
+        <button class="tab-btn" onclick="filterCategory('Wearables', this)">Wearables</button>
+        <button class="tab-btn" onclick="filterCategory('Accessories', this)">Accessories</button>
+        <button class="tab-btn" onclick="filterCategory('Fashion', this)">Fashion</button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="product-grid"></div>
+  </main>
+
+  <footer>
+    <p>© 2026 AlphaStore Inc. Internship Project Task 1. Built with Node.js, Express & Vanilla JS.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
